@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="620" viewBox="0 0 1250 620" role="img" aria-label="Bira shared analytics flow">
+  <defs>
+    <style>
+      .bg{fill:#fbfcf8}.ink{fill:#17211f}.muted{fill:#63706d}.panel{fill:#fff;stroke:#dce5df;stroke-width:2}.dark{fill:#192521}.teal{fill:#007c89}.green{fill:#0e7c66}.gold{fill:#f4b942}.text{font-family:Arial,Helvetica,sans-serif}.title{font-size:30px;font-weight:700}.h{font-size:17px;font-weight:700}.s{font-size:13px}.arrow{stroke:#007c89;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1250" height="620"/>
+  <text class="text title ink" x="60" y="64">Shared Analytics Flow</text>
+  <text class="text s muted" x="60" y="94">The website and Power BI are intentionally backed by the same marts and KPI catalog.</text>
+
+  <rect class="panel" x="80" y="200" width="230" height="140" rx="8"/>
+  <text class="text h ink" x="112" y="244">Clean Fact Tables</text>
+  <text class="text s muted" x="112" y="274">Revenue, rooms, tax,</text>
+  <text class="text s muted" x="112" y="296">occupancy, quality events</text>
+
+  <rect class="panel" x="390" y="160" width="230" height="220" rx="8"/>
+  <text class="text h ink" x="422" y="204">Mart Views</text>
+  <text class="text s muted" x="422" y="234">v_dashboard_overview</text>
+  <text class="text s muted" x="422" y="258">v_daily_revenue</text>
+  <text class="text s muted" x="422" y="282">v_occupancy</text>
+  <text class="text s muted" x="422" y="306">v_room_performance</text>
+  <text class="text s muted" x="422" y="330">v_powerbi_monthly_model</text>
+
+  <rect class="panel" x="390" y="430" width="230" height="110" rx="8"/>
+  <text class="text h ink" x="422" y="474">Metric Catalog</text>
+  <text class="text s muted" x="422" y="504">Formulas, labels, units,</text>
+  <text class="text s muted" x="422" y="526">allowed filters</text>
+
+  <rect class="panel" x="715" y="130" width="210" height="140" rx="8"/>
+  <circle class="teal" cx="755" cy="178" r="20"/>
+  <text class="text h ink" x="790" y="178">FastAPI</text>
+  <text class="text s muted" x="790" y="204">JSON endpoints</text>
+  <text class="text s muted" x="790" y="226">upload and lineage</text>
+
+  <rect class="panel" x="985" y="110" width="200" height="130" rx="8"/>
+  <text class="text h ink" x="1022" y="158">Bira Website</text>
+  <text class="text s muted" x="1022" y="188">Main showcase</text>
+  <text class="text s muted" x="1022" y="210">Interactive dashboard</text>
+
+  <rect class="panel" x="985" y="290" width="200" height="130" rx="8"/>
+  <text class="text h ink" x="1022" y="338">Power BI</text>
+  <text class="text s muted" x="1022" y="368">Connects to views</text>
+  <text class="text s muted" x="1022" y="390">Same KPI definitions</text>
+
+  <rect class="panel" x="715" y="435" width="210" height="120" rx="8"/>
+  <text class="text h ink" x="752" y="480">Future Chat</text>
+  <text class="text s muted" x="752" y="508">Approved views only</text>
+  <text class="text s muted" x="752" y="530">No raw OCR access</text>
+
+  <path class="arrow" d="M310 270 H390"/>
+  <path class="arrow" d="M620 235 H715"/>
+  <path class="arrow" d="M925 190 H985"/>
+  <path class="arrow" d="M620 315 C760 345 855 352 985 352"/>
+  <path class="arrow" d="M620 485 H715"/>
+  <path class="arrow" d="M820 435 C800 370 760 330 620 280"/>
+
+  <rect class="dark" x="80" y="560" width="1105" height="40" rx="8"/>
+  <text class="text s" x="104" y="585" fill="#f8fbf6">Result: no duplicated business logic across website, Power BI, and future chat. Bira calculates once and reuses everywhere.</text>
+</svg>

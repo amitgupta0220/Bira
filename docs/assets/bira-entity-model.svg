@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="900" viewBox="0 0 1300 900" role="img" aria-label="Bira entity relationship model">
+  <defs>
+    <style>
+      .bg{fill:#fbfcf8}.ink{fill:#17211f}.muted{fill:#63706d}.box{fill:#fff;stroke:#dce5df;stroke-width:2}.head{fill:#192521}.teal{fill:#007c89}.green{fill:#0e7c66}.gold{fill:#f4b942}.coral{fill:#f05d5e}.text{font-family:Arial,Helvetica,sans-serif}.title{font-size:30px;font-weight:700}.h{font-size:16px;font-weight:700}.s{font-size:12px}.line{stroke:#63706d;stroke-width:2;fill:none}.rel{stroke:#007c89;stroke-width:3;fill:none;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1300" height="900"/>
+  <text class="text title ink" x="60" y="60">Bira Entity Model</text>
+  <text class="text s muted" x="60" y="88">A simplified view of the source lineage, staging, analytics marts, and semantic metadata.</text>
+
+  <g transform="translate(60 130)">
+    <rect class="box" width="250" height="300" rx="8"/>
+    <rect class="head" width="250" height="44" rx="8"/>
+    <text class="text h" x="18" y="28" fill="#fff">ingestion</text>
+    <text class="text s ink" x="18" y="76">ingestion_file</text>
+    <text class="text s muted" x="36" y="98">sha256_hash unique</text>
+    <text class="text s ink" x="18" y="128">ingestion_run</text>
+    <text class="text s muted" x="36" y="150">report_type, period, status</text>
+    <text class="text s ink" x="18" y="180">extraction_page</text>
+    <text class="text s muted" x="36" y="202">page text, confidence</text>
+    <text class="text s ink" x="18" y="232">report_template</text>
+    <text class="text s ink" x="18" y="258">parser_registry</text>
+    <text class="text s ink" x="18" y="284">quarantine_record</text>
+  </g>
+
+  <g transform="translate(390 170)">
+    <rect class="box" width="230" height="210" rx="8"/>
+    <rect class="teal" width="230" height="44" rx="8"/>
+    <text class="text h" x="18" y="28" fill="#fff">staging</text>
+    <text class="text s ink" x="18" y="78">parsed_record</text>
+    <text class="text s muted" x="36" y="100">run_id</text>
+    <text class="text s muted" x="36" y="122">target_table</text>
+    <text class="text s muted" x="36" y="144">natural_key</text>
+    <text class="text s muted" x="36" y="166">record_hash unique per run</text>
+    <text class="text s muted" x="36" y="188">payload JSON</text>
+  </g>
+
+  <g transform="translate(700 110)">
+    <rect class="box" width="270" height="360" rx="8"/>
+    <rect class="green" width="270" height="44" rx="8"/>
+    <text class="text h" x="18" y="28" fill="#fff">mart</text>
+    <text class="text s ink" x="18" y="78">dim_hotel</text>
+    <text class="text s ink" x="18" y="104">dim_room</text>
+    <text class="text s ink" x="18" y="130">dim_guest_anonymized</text>
+    <line class="line" x1="18" y1="152" x2="250" y2="152"/>
+    <text class="text s ink" x="18" y="180">fact_daily_financials</text>
+    <text class="text s ink" x="18" y="206">fact_monthly_summary</text>
+    <text class="text s ink" x="18" y="232">fact_yearly_summary</text>
+    <text class="text s ink" x="18" y="258">fact_room_occupancy</text>
+    <text class="text s ink" x="18" y="284">fact_room_revenue</text>
+    <text class="text s ink" x="18" y="310">fact_tax_exempt_revenue</text>
+    <text class="text s ink" x="18" y="336">fact_data_quality_event</text>
+  </g>
+
+  <g transform="translate(1030 155)">
+    <rect class="box" width="220" height="270" rx="8"/>
+    <rect class="gold" width="220" height="44" rx="8"/>
+    <text class="text h ink" x="18" y="28">semantic</text>
+    <text class="text s ink" x="18" y="78">metric_catalog</text>
+    <text class="text s muted" x="36" y="100">formula, source_view</text>
+    <text class="text s ink" x="18" y="130">field_catalog</text>
+    <text class="text s ink" x="18" y="156">business_glossary</text>
+    <text class="text s ink" x="18" y="182">query_examples</text>
+    <text class="text s ink" x="18" y="208">access_policy</text>
+    <text class="text s muted" x="18" y="238">Future chat reads here</text>
+  </g>
+
+  <g transform="translate(700 565)">
+    <rect class="box" width="550" height="180" rx="8"/>
+    <rect class="coral" width="550" height="44" rx="8"/>
+    <text class="text h" x="18" y="28" fill="#fff">shared views</text>
+    <text class="text s ink" x="20" y="82">v_dashboard_overview</text>
+    <text class="text s ink" x="20" y="110">v_daily_revenue</text>
+    <text class="text s ink" x="20" y="138">v_occupancy</text>
+    <text class="text s ink" x="290" y="82">v_room_performance</text>
+    <text class="text s ink" x="290" y="110">v_tax_exempt</text>
+    <text class="text s ink" x="290" y="138">v_powerbi_monthly_model</text>
+  </g>
+
+  <path class="rel" d="M310 260 H390"/>
+  <path class="rel" d="M620 275 H700"/>
+  <path class="rel" d="M970 280 H1030"/>
+  <path class="rel" d="M835 470 V565"/>
+  <path class="rel" d="M1125 425 C1125 500 1060 530 1000 565"/>
+
+  <text class="text s muted" x="330" y="248">raw to parsed</text>
+  <text class="text s muted" x="632" y="263">validated load</text>
+  <text class="text s muted" x="990" y="268">KPI meaning</text>
+</svg>

@@ -1,0 +1,48 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: bira-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-bira}
+      POSTGRES_USER: ${POSTGRES_USER:-bira}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bira_dev_password}
+    ports:
+      - "5432:5432"
+    volumes:
+      - bira-postgres-data:/var/lib/postgresql/data
+      - ./database/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-bira} -d ${POSTGRES_DB:-bira}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: ./backend
+    container_name: bira-api
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-bira}:${POSTGRES_PASSWORD:-bira_dev_password}@postgres:5432/${POSTGRES_DB:-bira}
+      ANONYMIZATION_SALT: ${ANONYMIZATION_SALT:-replace-this-before-real-ingestion}
+      OCR_ENABLED: ${OCR_ENABLED:-true}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  web:
+    build:
+      context: ./frontend
+    container_name: bira-web
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+
+volumes:
+  bira-postgres-data:

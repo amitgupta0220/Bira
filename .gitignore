@@ -1,0 +1,24 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Real hotel exports should stay local/private.
+*.pdf
+data/raw/*
+!data/raw/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+
+# Keep only anonymized examples in git.
+!data/samples/
+!data/samples/**

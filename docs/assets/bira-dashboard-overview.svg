@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Bira dashboard overview mockup">
+  <rect width="1200" height="720" fill="#fbfcf8"/>
+  <rect x="0" y="0" width="230" height="720" fill="#192521"/>
+  <rect x="28" y="30" width="42" height="42" rx="8" fill="#f4b942"/>
+  <text x="42" y="58" font-family="Arial" font-size="22" font-weight="700" fill="#17211f">B</text>
+  <text x="84" y="48" font-family="Arial" font-size="24" font-weight="700" fill="#ffffff">Bira</text>
+  <text x="84" y="68" font-family="Arial" font-size="12" fill="#b9c8c0">Hotel PDF Intelligence</text>
+  <g fill="#dce7df" font-family="Arial" font-size="15">
+    <text x="34" y="130">Overview</text>
+    <text x="34" y="172">Revenue</text>
+    <text x="34" y="214">Occupancy</text>
+    <text x="34" y="256">Tax Exempt</text>
+    <text x="34" y="298">Data Quality</text>
+    <text x="34" y="340">Ingestion</text>
+  </g>
+  <text x="270" y="52" font-family="Arial" font-size="12" font-weight="700" fill="#007c89">SANITIZED SAMPLE DATA</text>
+  <text x="270" y="90" font-family="Arial" font-size="40" font-weight="700" fill="#17211f">Overview</text>
+  <g>
+    <rect x="270" y="125" width="200" height="125" rx="8" fill="#ffffff" stroke="#dce5df"/>
+    <rect x="270" y="125" width="200" height="6" rx="3" fill="#007c89"/>
+    <text x="292" y="158" font-family="Arial" font-size="13" fill="#63706d">Total revenue</text>
+    <text x="292" y="203" font-family="Arial" font-size="30" font-weight="700" fill="#17211f">$897K</text>
+    <text x="292" y="228" font-family="Arial" font-size="12" fill="#63706d">Charges across loaded months</text>
+    <rect x="492" y="125" width="200" height="125" rx="8" fill="#ffffff" stroke="#dce5df"/>
+    <rect x="492" y="125" width="200" height="6" rx="3" fill="#0e7c66"/>
+    <text x="514" y="158" font-family="Arial" font-size="13" fill="#63706d">Occupancy</text>
+    <text x="514" y="203" font-family="Arial" font-size="30" font-weight="700" fill="#17211f">45.0%</text>
+    <text x="514" y="228" font-family="Arial" font-size="12" fill="#63706d">13,890 room nights</text>
+    <rect x="714" y="125" width="200" height="125" rx="8" fill="#ffffff" stroke="#dce5df"/>
+    <rect x="714" y="125" width="200" height="6" rx="3" fill="#f4b942"/>
+    <text x="736" y="158" font-family="Arial" font-size="13" fill="#63706d">ADR</text>
+    <text x="736" y="203" font-family="Arial" font-size="30" font-weight="700" fill="#17211f">$70.16</text>
+    <text x="736" y="228" font-family="Arial" font-size="12" fill="#63706d">Average daily room rate</text>
+    <rect x="936" y="125" width="200" height="125" rx="8" fill="#ffffff" stroke="#dce5df"/>
+    <rect x="936" y="125" width="200" height="6" rx="3" fill="#f05d5e"/>
+    <text x="958" y="158" font-family="Arial" font-size="13" fill="#63706d">Quality score</text>
+    <text x="958" y="203" font-family="Arial" font-size="30" font-weight="700" fill="#17211f">88/100</text>
+    <text x="958" y="228" font-family="Arial" font-size="12" fill="#63706d">Duplicate and validation aware</text>
+  </g>
+  <rect x="270" y="280" width="585" height="350" rx="8" fill="#ffffff" stroke="#dce5df"/>
+  <text x="292" y="318" font-family="Arial" font-size="12" font-weight="700" fill="#007c89">MONTHLY PACE</text>
+  <text x="292" y="348" font-family="Arial" font-size="22" font-weight="700" fill="#17211f">Room Revenue Trend</text>
+  <g transform="translate(300 390)">
+    <rect x="0" y="130" width="25" height="90" rx="6" fill="#007c89"/>
+    <rect x="42" y="95" width="25" height="125" rx="6" fill="#007c89"/>
+    <rect x="84" y="102" width="25" height="118" rx="6" fill="#007c89"/>
+    <rect x="126" y="112" width="25" height="108" rx="6" fill="#007c89"/>
+    <rect x="168" y="88" width="25" height="132" rx="6" fill="#007c89"/>
+    <rect x="210" y="96" width="25" height="124" rx="6" fill="#007c89"/>
+    <rect x="252" y="78" width="25" height="142" rx="6" fill="#007c89"/>
+    <rect x="294" y="108" width="25" height="112" rx="6" fill="#0e7c66"/>
+    <rect x="336" y="145" width="25" height="75" rx="6" fill="#0e7c66"/>
+    <rect x="378" y="103" width="25" height="117" rx="6" fill="#0e7c66"/>
+    <rect x="420" y="113" width="25" height="107" rx="6" fill="#0e7c66"/>
+    <rect x="462" y="90" width="25" height="130" rx="6" fill="#0e7c66"/>
+    <rect x="504" y="94" width="25" height="126" rx="6" fill="#0e7c66"/>
+  </g>
+  <rect x="885" y="280" width="251" height="350" rx="8" fill="#ffffff" stroke="#dce5df"/>
+  <text x="907" y="318" font-family="Arial" font-size="12" font-weight="700" fill="#007c89">OPERATIONAL MIX</text>
+  <text x="907" y="348" font-family="Arial" font-size="22" font-weight="700" fill="#17211f">Current Signal</text>
+  <rect x="907" y="382" width="207" height="58" rx="8" fill="#f3f7f2"/>
+  <text x="923" y="416" font-family="Arial" font-size="14" fill="#63706d">Room revenue</text>
+  <text x="1010" y="416" font-family="Arial" font-size="18" font-weight="700" fill="#17211f">$865K</text>
+  <rect x="907" y="458" width="207" height="58" rx="8" fill="#f3f7f2"/>
+  <text x="923" y="492" font-family="Arial" font-size="14" fill="#63706d">Payments</text>
+  <text x="1010" y="492" font-family="Arial" font-size="18" font-weight="700" fill="#17211f">$874K</text>
+  <rect x="907" y="534" width="207" height="58" rx="8" fill="#f3f7f2"/>
+  <text x="923" y="568" font-family="Arial" font-size="14" fill="#63706d">Tax</text>
+  <text x="1010" y="568" font-family="Arial" font-size="18" font-weight="700" fill="#17211f">$58K</text>
+</svg>

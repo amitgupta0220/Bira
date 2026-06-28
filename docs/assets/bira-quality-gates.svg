@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="720" viewBox="0 0 1250 720" role="img" aria-label="Bira quality gates">
+  <defs>
+    <style>
+      .bg{fill:#fbfcf8}.ink{fill:#17211f}.muted{fill:#63706d}.panel{fill:#fff;stroke:#dce5df;stroke-width:2}.ok{fill:#ddf3ea;stroke:#0e7c66;stroke-width:2}.warn{fill:#fff1c7;stroke:#f4b942;stroke-width:2}.bad{fill:#ffe4df;stroke:#f05d5e;stroke-width:2}.text{font-family:Arial,Helvetica,sans-serif}.title{font-size:30px;font-weight:700}.h{font-size:17px;font-weight:700}.s{font-size:13px}.arrow{stroke:#007c89;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1250" height="720"/>
+  <text class="text title ink" x="60" y="64">Bira Quality Gates</text>
+  <text class="text s muted" x="60" y="94">Every PDF passes checks before it can influence final analytics.</text>
+
+  <rect class="panel" x="70" y="160" width="190" height="110" rx="8"/>
+  <text class="text h ink" x="100" y="204">New PDF</text>
+  <text class="text s muted" x="100" y="232">Upload or raw folder</text>
+
+  <rect class="panel" x="320" y="140" width="210" height="150" rx="8"/>
+  <text class="text h ink" x="350" y="184">Gate 1</text>
+  <text class="text s muted" x="350" y="214">File hash duplicate</text>
+  <text class="text s muted" x="350" y="236">Page count captured</text>
+  <text class="text s muted" x="350" y="258">Source lineage saved</text>
+
+  <rect class="panel" x="590" y="140" width="210" height="150" rx="8"/>
+  <text class="text h ink" x="620" y="184">Gate 2</text>
+  <text class="text s muted" x="620" y="214">OCR confidence</text>
+  <text class="text s muted" x="620" y="236">Report classification</text>
+  <text class="text s muted" x="620" y="258">Known template match</text>
+
+  <rect class="panel" x="860" y="140" width="230" height="150" rx="8"/>
+  <text class="text h ink" x="890" y="184">Gate 3</text>
+  <text class="text s muted" x="890" y="214">Record natural keys</text>
+  <text class="text s muted" x="890" y="236">Balance checks</text>
+  <text class="text s muted" x="890" y="258">ADR and stay outliers</text>
+
+  <rect class="ok" x="870" y="420" width="220" height="120" rx="8"/>
+  <text class="text h ink" x="902" y="466">Approved</text>
+  <text class="text s muted" x="902" y="494">Clean mart tables</text>
+  <text class="text s muted" x="902" y="516">Website and Power BI</text>
+
+  <rect class="warn" x="585" y="420" width="220" height="120" rx="8"/>
+  <text class="text h ink" x="617" y="466">Flagged</text>
+  <text class="text s muted" x="617" y="494">Loaded with warning</text>
+  <text class="text s muted" x="617" y="516">Visible in quality page</text>
+
+  <rect class="bad" x="300" y="420" width="220" height="120" rx="8"/>
+  <text class="text h ink" x="332" y="466">Quarantined</text>
+  <text class="text s muted" x="332" y="494">Unknown layout</text>
+  <text class="text s muted" x="332" y="516">Low trust extraction</text>
+
+  <path class="arrow" d="M260 215 H320"/>
+  <path class="arrow" d="M530 215 H590"/>
+  <path class="arrow" d="M800 215 H860"/>
+  <path class="arrow" d="M975 290 V420"/>
+  <path class="arrow" d="M695 290 V420"/>
+  <path class="arrow" d="M410 290 V420"/>
+
+  <text class="text s muted" x="905" y="345">passes all gates</text>
+  <text class="text s muted" x="620" y="345">valid but suspicious</text>
+  <text class="text s muted" x="335" y="345">unsafe to load</text>
+</svg>

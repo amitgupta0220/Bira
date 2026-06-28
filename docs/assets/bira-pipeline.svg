@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-label="Bira ingestion pipeline">
+  <rect width="1100" height="360" rx="8" fill="#fbfcf8"/>
+  <g font-family="Arial" font-size="16" fill="#17211f">
+    <rect x="40" y="120" width="145" height="84" rx="8" fill="#ffffff" stroke="#dce5df"/>
+    <text x="76" y="155" font-weight="700">PDF</text>
+    <text x="66" y="180" fill="#63706d" font-size="13">Upload</text>
+    <rect x="230" y="120" width="145" height="84" rx="8" fill="#ffffff" stroke="#dce5df"/>
+    <text x="258" y="155" font-weight="700">Register</text>
+    <text x="256" y="180" fill="#63706d" font-size="13">Hash check</text>
+    <rect x="420" y="120" width="145" height="84" rx="8" fill="#ffffff" stroke="#dce5df"/>
+    <text x="466" y="155" font-weight="700">OCR</text>
+    <text x="452" y="180" fill="#63706d" font-size="13">Page text</text>
+    <rect x="610" y="120" width="145" height="84" rx="8" fill="#ffffff" stroke="#dce5df"/>
+    <text x="640" y="155" font-weight="700">Classify</text>
+    <text x="635" y="180" fill="#63706d" font-size="13">Template</text>
+    <rect x="800" y="120" width="145" height="84" rx="8" fill="#ffffff" stroke="#dce5df"/>
+    <text x="842" y="155" font-weight="700">Validate</text>
+    <text x="828" y="180" fill="#63706d" font-size="13">Quality rules</text>
+    <rect x="955" y="50" width="105" height="70" rx="8" fill="#ddf3ea" stroke="#0e7c66"/>
+    <text x="981" y="82" font-weight="700">Marts</text>
+    <text x="975" y="104" fill="#0e7c66" font-size="13">Approved</text>
+    <rect x="955" y="225" width="105" height="70" rx="8" fill="#fff1c7" stroke="#f4b942"/>
+    <text x="972" y="257" font-weight="700">Review</text>
+    <text x="974" y="279" fill="#7a5400" font-size="13">Quarantine</text>
+  </g>
+  <g stroke="#007c89" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M185 162 H230"/>
+    <path d="M375 162 H420"/>
+    <path d="M565 162 H610"/>
+    <path d="M755 162 H800"/>
+    <path d="M945 145 C980 125 980 120 1005 120"/>
+    <path d="M945 180 C980 210 980 225 1005 225"/>
+  </g>
+</svg>
